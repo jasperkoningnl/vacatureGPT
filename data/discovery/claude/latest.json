@@ -1,4 +1,31 @@
 {
-  "run_date": "2026-11-27",
-  "postings": []
+  "run_date": "2026-11-30",
+  "postings": [
+    {
+      "company": "CliniClowns",
+      "title": "Expert interne communicatie",
+      "location": "",
+      "remote_policy": "unknown",
+      "hours": "",
+      "salary": "",
+      "posted_date": "",
+      "source": "other",
+      "source_url": "https://magnet.me/nl-NL/vacature/1061622/expert-interne-communicatie",
+      "direct_url": null,
+      "first_seen": "2026-11-30"
+    },
+    {
+      "company": "Conclusion",
+      "title": "Webredacteur",
+      "location": "Utrecht",
+      "remote_policy": "unknown",
+      "hours": "",
+      "salary": "",
+      "posted_date": "",
+      "source": "other",
+      "source_url": "https://magnet.me/nl-NL/vacature/1057145/webredacteur",
+      "direct_url": null,
+      "first_seen": "2026-11-30"
+    }
+  ]
 }
