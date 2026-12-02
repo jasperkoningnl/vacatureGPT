@@ -1,1 +1,18 @@
-{"run_date":"2026-12-01","postings":[]}
+{
+  "run_date": "2026-12-02",
+  "postings": [
+    {
+      "company": "Jaarbeurs",
+      "title": "Content Coördinator",
+      "location": "Utrecht",
+      "remote_policy": "unknown",
+      "hours": "",
+      "salary": "",
+      "posted_date": "",
+      "source": "other",
+      "source_url": "https://werkenbij.jaarbeurs.nl/o/content-coordinator?lang=en",
+      "direct_url": "https://werkenbij.jaarbeurs.nl/o/content-coordinator?lang=en",
+      "first_seen": "2026-12-02"
+    }
+  ]
+}
